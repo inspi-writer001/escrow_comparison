@@ -1,0 +1,8 @@
+[project]
+name = "quasar_escrow"
+
+[toolchain]
+type = "solana"
+
+[testing]
+framework = "quasarsvm-rust"
